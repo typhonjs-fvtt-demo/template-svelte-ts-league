@@ -3,7 +3,6 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "target": "ES2022",
-    "baseUrl": ".",
 
     "types": [
       "@league-of-foundry-developers/foundry-vtt-types",
