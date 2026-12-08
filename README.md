@@ -7,7 +7,9 @@
 Provides a barebones [Foundry VTT](https://foundryvtt.com/) module template repo to get set up with using the [TyphonJS Runtime Library](https://github.com/typhonjs-fvtt-lib/runtime), [Svelte](https://svelte.dev/), and [Typescript](https://www.typescriptlang.org/).
 
 The Foundry types being used is [foundry-vtt-types](https://github.com/League-of-Foundry-Developers/foundry-vtt-types).
-The League's community types have been a long running work in progress. If you are developing for the PF2E game system
+The League's community types have been a long running work in progress. Presently the latest v14 `beta` release is configured. To install use `npm install --allow-git=all` as the types internally link github repos. The final v14 types release should not require `--allow-git=all`.
+
+If you are developing for the PF2E game system
 and / or would like to try out different types granted w/ some PF2E specifics please see [template-svelte-ts-pf2e](https://github.com/typhonjs-fvtt-demo/template-svelte-ts-pf2e).
 
 [TRL API docs](https://typhonjs-fvtt-lib.github.io/api-docs/index.html)
